@@ -1,0 +1,6 @@
+Introduction
+
+Retail businesses generate vast amounts of transactional data daily, offering valuable insights into store performance and customer behavior. Extracting these insights is critical for improving operations, inventory management, and profitability.
+This project, Retail Store Performance Insights, utilizes cloud technologies to collect, analyze, and visualize retail sales data efficiently. Using Azure Storage (Blob Containers), datasets were securely stored and managed. Azure Machine Learning Notebooks were employed to process the data with Python, performing cleaning, summarization, and analysis to generate insights such as store-wise sales, product-wise trends, and monthly sales patterns.
+Processed results were exported and visualized through Power BI, creating dynamic dashboards that highlighted top-performing stores, seasonal sales variations, and revenue distribution across product categories.
+By integrating Azure’s scalable cloud infrastructure with data analytics and visualization, the project provides a real-time, cost-effective, and actionable solution for retail performance management, empowering businesses to make faster, smarter decisions.
